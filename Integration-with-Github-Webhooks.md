@@ -1,0 +1,3 @@
+Many CTF organizers will want to store their problems in a Github repository to make it easier to collaborate on problem writing. And since OpenCTF is run over Docker containers, adding problems to the platform can be a pain. A *webhook* is an endpoint that will cause the platform to pull a certain repository and add the problems in that repository to the database. This webhook can be triggered whenever someone pushes to the repository.
+
+    // TODO Finish writing.
